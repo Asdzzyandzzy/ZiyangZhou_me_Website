@@ -1,6 +1,6 @@
 import { links } from "@/content/links";
 import { profile } from "@/content/profile";
-import { scholarshipSummary } from "@/content/scholarship";
+import { honors } from "@/content/honors";
 import { projects } from "@/content/projects";
 import { sortProjectsByPortfolioPriority } from "@/lib/projectOrdering";
 
@@ -14,13 +14,13 @@ export function GET() {
     "# Ziyang Zhou (周梓洋)", "",
     `> ${profile.role.en}. BSc expected May 2027.`, "",
     profile.about.en[0], "", profile.about.zh[0], "",
-    "## Scholarship", "", scholarshipSummary.en, "",
     "## Profile pages", "",
     `- [English home](${home}/): Machine learning focus and selected work.`,
     `- [中文首页](${home}/zh/): 周梓洋、UBC 统计学与机器学习。`,
     `- [About](${home}/about/): Background, strengths and technical toolkit.`,
     `- [Experience](${home}/experience/): Internship roles and UBC education.`,
     `- [Projects](${home}/projects/): Complete project collection.`,
+    `- [Honors & Awards](${home}/#honors): ${honors.map(({ name }) => name.en).join(" and ")} at UBC.`,
     `- [CV](${home}/resume/): Current resume.`,
     `- [Contact](${home}/contact/): Opportunities and collaboration.`,
     "", "## Project case studies", "",

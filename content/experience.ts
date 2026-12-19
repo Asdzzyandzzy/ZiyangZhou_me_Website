@@ -1,5 +1,5 @@
 import type { LocalizedList, LocalizedText } from "@/lib/i18n";
-import { scholarshipSummary } from "@/content/scholarship";
+import { honors } from "@/content/honors";
 
 export type ExperienceItem = {
   id: string;
@@ -90,14 +90,12 @@ export const experiences: ExperienceItem[] = [
     },
     description: {
       en: [
-        scholarshipSummary.en,
-        "Dean's List, first year, 2023-24 Winter Session.",
+        ...honors.map(({ name, session }) => `${name.en}, ${session.en}.`),
         "Coursework includes applied machine learning, algorithms and data structures, models of computation, statistics, and calculus.",
         "Selected course marks: Basic Algorithms and Data Structures 86%; Applied Machine Learning 83%; Finding Relationships in Data 80%."
       ],
       zh: [
-        scholarshipSummary.zh,
-        "大一获 Dean's List 荣誉（2023-24 冬季学年）。",
+        ...honors.map(({ name, session }) => `${name.zh}，${session.zh}。`),
         "课程包括应用机器学习、算法与数据结构、计算模型、统计学和微积分。",
         "部分课程成绩：基础算法与数据结构 86%，应用机器学习 83%，数据关系分析 80%。"
       ]

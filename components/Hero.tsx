@@ -4,7 +4,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { links } from "@/content/links";
 import { profile } from "@/content/profile";
-import { scholarship } from "@/content/scholarship";
 import { pickText } from "@/lib/i18n";
 import { useLanguage } from "@/components/LanguageProvider";
 
@@ -29,18 +28,6 @@ export function Hero() {
           <p className="mt-5 text-balance text-2xl font-medium leading-snug text-ink">
             {t("home.focus")}
           </p>
-          <Link
-            href="/experience/#ubc-statistics"
-            className="group mt-6 block w-fit border-l-4 border-accent pl-4"
-          >
-            <span className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-              <strong className="text-xl font-semibold text-accent">{pickText(scholarship.amount, language)}</strong>
-              <span className="text-sm font-medium text-gray-600">UBC · {scholarship.session}</span>
-            </span>
-            <span className="mt-1 block text-balance text-base font-semibold leading-6 text-ink underline-offset-4 group-hover:underline">
-              {pickText(scholarship.name, language)}
-            </span>
-          </Link>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-muted">
             {t("home.subhead")}
           </p>
