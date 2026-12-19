@@ -1,4 +1,5 @@
 import type { LocalizedList, LocalizedText } from "@/lib/i18n";
+import { scholarshipSummary } from "@/content/scholarship";
 
 export const profile = {
   name: "Ziyang Zhou",
@@ -27,6 +28,7 @@ export const profile = {
   highlights: {
     en: [
       "UBC BSc in Statistics, expected May 2027",
+      scholarshipSummary.en,
       "Dean's List, 2023-24 Winter Session",
       "Applied ML: feature engineering, tree ensembles and model validation",
       "Forecasting and GLM modeling applied in 2026 industry internships",
@@ -34,6 +36,7 @@ export const profile = {
     ],
     zh: [
       "UBC 统计学理学学士，预计 2027 年 5 月毕业",
+      scholarshipSummary.zh,
       "Dean's List，2023-24 冬季学年",
       "应用机器学习：特征工程、树模型集成与模型验证",
       "在 2026 年实习中应用预测建模与 GLM 方法",

@@ -1,5 +1,6 @@
 import { links } from "@/content/links";
 import { profile } from "@/content/profile";
+import { scholarshipSummary } from "@/content/scholarship";
 
 // Emit identity information in the exported HTML, without waiting for JavaScript.
 export function SiteStructuredData() {
@@ -25,6 +26,7 @@ export function SiteStructuredData() {
         alternateName: [profile.chineseName, "Asdzzyandzzy"],
         givenName: "Ziyang",
         familyName: "Zhou",
+        award: scholarshipSummary.en,
         url: home,
         image: new URL("/images/profile.jpg", home).toString(),
         description:

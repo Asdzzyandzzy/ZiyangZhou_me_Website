@@ -27,7 +27,7 @@ export const translations = {
       headline: "Ziyang Zhou",
       focus: "Machine learning, grounded in statistics.",
       subhead:
-        "I'm Ziyang Zhou (周梓洋), a UBC Statistics undergraduate focused on applied machine learning. My strengths span feature engineering, predictive modeling and rigorous validation, with work in forecasting, financial prediction and AI systems.",
+        "I study Statistics at UBC and build models for forecasting and financial analysis. I’m especially interested in which features improve predictions and how well those gains hold up on new data.",
       focusTitle: "Where I focus",
       focusDescription: "Three connected areas: building models, testing their reliability and turning them into useful applications.",
       aboutTitle: "The statistical foundation",
@@ -124,7 +124,7 @@ export const translations = {
       headline: "周梓洋",
       focus: "以统计学为基础，专注机器学习。",
       subhead:
-        "我是周梓洋（Ziyang Zhou），UBC 统计学本科生，专注应用机器学习。我擅长特征工程、预测建模与严谨的模型验证，实践涉及时间序列预测、金融预测及 AI 应用。",
+        "我在 UBC 学习统计学，用机器学习做时间序列预测和金融数据分析。我尤其关注哪些特征有助于预测，以及换一批数据后，这些改进能否保持。",
       focusTitle: "核心方向",
       focusDescription: "从构建模型、验证可靠性，到将模型用于实际问题，形成相互连接的三个方向。",
       aboutTitle: "统计学基础与实践",
