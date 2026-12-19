@@ -25,11 +25,32 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-      <nav aria-label={language === "zh" ? "首页目录" : "On this page"} className="border-b border-line bg-white">
+      <section id="honors" aria-labelledby="honors-heading" className="mx-auto max-w-6xl scroll-mt-44 px-5 lg:scroll-mt-24">
+        <div className="grid gap-5 py-8 md:grid-cols-[1fr_2fr] md:items-center md:gap-10">
+          <div>
+            <h2 id="honors-heading" className="text-xl font-semibold text-ink lg:text-2xl">
+              {t("home.honorsTitle")}
+            </h2>
+            <p className="mt-2 text-sm text-muted">{t("home.honorsSchool")}</p>
+          </div>
+          <ul className="divide-y divide-line">
+            {honors.map(({ name, session, amount }) => (
+              <li key={name.en} className="py-3 first:pt-0 last:pb-0">
+                <h3 className="text-balance font-medium leading-6 text-ink">{pickText(name, language)}</h3>
+                <p className="mt-1 text-sm leading-5 text-muted">
+                  {pickText(session, language)}
+                  {amount && <span className="whitespace-nowrap"> · {pickText(amount, language)}</span>}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <nav aria-label={language === "zh" ? "首页目录" : "On this page"} className="border-y border-line bg-white">
         <div className="mx-auto flex max-w-6xl flex-wrap gap-x-8 gap-y-3 px-5 py-5 text-sm font-medium text-muted">
           <a href="#focus" className="hover:text-ink">{t("home.focusTitle")}</a>
           <a href="#selected-work" className="hover:text-ink">{t("home.projectsTitle")}</a>
-          <a href="#honors" className="hover:text-ink">{t("home.honorsTitle")}</a>
           <a href="#experience" className="hover:text-ink">{t("home.experienceTitle")}</a>
           <a href="#background" className="hover:text-ink">{t("nav.about")}</a>
           <a href="#contact" className="hover:text-ink">{t("nav.contact")}</a>
@@ -61,32 +82,9 @@ export default function HomePage() {
         </div>
       </Section>
 
-      <section id="honors" aria-labelledby="honors-heading" className="reveal mx-auto max-w-6xl scroll-mt-44 px-5 lg:scroll-mt-24">
-        <div className="grid gap-6 border-y border-line py-10 lg:grid-cols-[1fr_2fr] lg:items-center lg:gap-10">
-          <div>
-            <p className="mb-3 text-xs font-semibold text-accent">03 / ACADEMICS</p>
-            <h2 id="honors-heading" className="text-2xl font-semibold text-ink md:text-3xl">
-              {t("home.honorsTitle")}
-            </h2>
-            <p className="mt-2 text-sm text-muted">{t("home.honorsSchool")}</p>
-          </div>
-          <ul className="divide-y divide-line">
-            {honors.map(({ name, session, amount }) => (
-              <li key={name.en} className="py-4 first:pt-0 last:pb-0">
-                <h3 className="text-balance font-medium leading-6 text-ink">{pickText(name, language)}</h3>
-                <p className="mt-1 text-sm leading-5 text-muted">
-                  {pickText(session, language)}
-                  {amount && <span className="whitespace-nowrap"> · {pickText(amount, language)}</span>}
-                </p>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
       <Section
         id="experience"
-        eyebrow="04 / EXPERIENCE"
+        eyebrow="03 / EXPERIENCE"
         title={t("home.experienceTitle")}
         action={
           <Link className="btn-secondary" href="/experience">
@@ -103,7 +101,7 @@ export default function HomePage() {
 
       <Section
         id="background"
-        eyebrow="05 / BACKGROUND"
+        eyebrow="04 / BACKGROUND"
         title={t("home.aboutTitle")}
         description={pickText(profile.summary, language)}
         action={
@@ -119,13 +117,13 @@ export default function HomePage() {
         </div>
       </Section>
 
-      <Section eyebrow="06 / TOOLKIT" title={t("home.skillsTitle")}>
+      <Section eyebrow="05 / TOOLKIT" title={t("home.skillsTitle")}>
         <SkillGrid />
       </Section>
 
       <Section
         id="contact"
-        eyebrow="07 / CONNECT"
+        eyebrow="06 / CONNECT"
         title={t("home.contactTitle")}
         description={t("contact.intro")}
         action={
